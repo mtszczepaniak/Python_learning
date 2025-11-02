@@ -1,0 +1,21 @@
+Environment Management
+
+List all environments	conda env list
+or conda info --envs	Shows all your conda envs and paths
+Create a new environment	conda create --name myenv	Creates an empty env (Python not included yet)
+Create with Python version	conda create --name myenv python=3.11	Good for data projects
+Activate an environment	conda activate myenv	Switch to that env
+Deactivate current env	conda deactivate	Returns to base or system
+Remove an environment	conda remove --name myenv --all	Deletes it completely
+Clone an environment	conda create --name newenv --clone oldenv	Duplicates everything
+
+Package Management
+
+List installed packages	conda list	Shows all packages in the active env
+Install a package	conda install numpy	Installs from Conda’s default channel
+Install specific version	conda install pandas=2.1.1	Pins the version
+Install from a channel	conda install -c conda-forge seaborn	Useful for extra libraries
+Update a package	conda update numpy	Updates to latest compatible version
+Update all packages	conda update --all	Updates everything in the env
+Remove a package	conda remove package_name	Uninstalls it
+Search for a package	conda search matplotlib	Checks what versions are available
